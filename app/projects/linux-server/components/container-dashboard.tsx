@@ -138,10 +138,10 @@ const containers: Container[] = [
     status: "running",
   },
   {
-    name: "readarr",
-    image: "lscr.io/linuxserver/readarr:develop",
-    ports: "8787:8787/tcp",
-    ip: "172.10.10.138",
+    name: "chaptarr",
+    image: "lscr.io/linuxserver/chaptarr:develop",
+    ports: "8789:8789/tcp",
+    ip: "172.10.10.143",
     status: "running",
   },
   {

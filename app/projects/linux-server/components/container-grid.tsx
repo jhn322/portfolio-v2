@@ -18,7 +18,7 @@ const containerCategories = [
       "Radarr",
       "Radarr-remux",
       "Lidarr",
-      "Readarr",
+      "Chaptarr",
       "Prowlarr",
       "Cleanuparr",
     ],
