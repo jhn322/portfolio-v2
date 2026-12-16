@@ -183,6 +183,13 @@ const containers: Container[] = [
     ip: "192.168.208.2",
     status: "running",
   },
+  {
+    name: "threadsc",
+    image: "threadsc-threadsc",
+    ports: "8765:8765",
+    ip: "172.16.16.2",
+    status: "running",
+  },
 
   // Transcoding
   {
@@ -313,6 +320,13 @@ const containers: Container[] = [
     image: "ghcr.io/jordanlambrecht/calendarr:latest",
     ports: "-",
     ip: "172.16.7.2",
+    status: "healthy",
+  },
+  {
+    name: "media-preview-generator",
+    image: "stevezzau/media_preview_generator:latest",
+    ports: "9191:8080",
+    ip: "172.16.15.2",
     status: "healthy",
   },
 

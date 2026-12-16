@@ -33,7 +33,7 @@ const containerCategories = [
   {
     name: "Download Clients",
     color: "bg-green-500",
-    containers: ["qBittorrent", "MeTube"],
+    containers: ["qBittorrent", "MeTube", "Threadsc"],
     description: "Torrent client and video downloader",
   },
   {
@@ -65,6 +65,7 @@ const containerCategories = [
       "Yaml-url-checker",
       "Calendarr",
       "Watchstate",
+      "Media-preview-generator",
     ],
     description:
       "Viewing stats, analytics, schedule, links checker, and external service sync",
